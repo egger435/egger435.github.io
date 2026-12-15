@@ -1439,7 +1439,7 @@ pre code {
     vertical-align: middle;
   }
   .links-of-author a::before {
-    background: #ff781f;
+    background: #9da7f2;
     display: inline-block;
     margin-right: 3px;
     transform: translateY(-2px);
@@ -3077,4 +3077,65 @@ header.header {
   .comments {
     padding: 10px 12px;
   }
+}
+.notebook-entry-wrap {
+  margin-top: 12px;
+  background: transparent;
+  border-radius: 0;
+  box-shadow: none;
+}
+.notebook-entry {
+  display: block;
+  width: 160px;
+  max-width: 100%;
+  margin: 0 auto;
+  border-bottom: 0;
+  color: inherit;
+}
+.notebook-entry:hover,
+.notebook-entry:focus {
+  border-bottom: 0;
+  color: inherit;
+}
+.notebook-entry-cover {
+  display: block;
+  width: 100%;
+  height: auto;
+  border: 1px solid rgba(255,255,255,0.28);
+  border-radius: 0;
+  box-sizing: border-box;
+  opacity: 1;
+  transition: border-color 0.2s ease;
+}
+.notebook-entry:hover .notebook-entry-cover,
+.notebook-entry:focus .notebook-entry-cover {
+  border-color: rgba(255,255,255,0.5);
+}
+.notebook-entry-caption {
+  display: block;
+  margin-top: 8px;
+  color: rgba(255,255,255,0.72);
+  font-size: 12px;
+  line-height: 1.4;
+  text-align: center;
+}
+.post-body .notebook-list {
+  margin: 8px 0 24px;
+  padding: 0;
+  list-style: none;
+}
+.post-body .notebook-list li {
+  margin: 0;
+  padding: 10px 0;
+  border-bottom: 1px dashed rgba(127,127,127,0.3);
+}
+.post-body .notebook-list a {
+  border-bottom: 0;
+  color: var(--link-color);
+  font-size: 1em;
+  line-height: 1.6;
+}
+.post-body .notebook-list a:hover,
+.post-body .notebook-list a:focus {
+  color: var(--link-hover-color);
 }
